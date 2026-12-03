@@ -736,13 +736,13 @@ Cặp ngoặc tròn bao ngoài dòng 3–4 cho phép **xuống dòng giữa ch�
 
 **Toán học: hệ số tương quan Pearson**
 
-$$r = \frac{\sum (x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum (x_i-\bar x)^2}\;\sqrt{\sum (y_i-\bar y)^2}}$$
+$$r = \frac{\sum (x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum (x_i-\bar x)^2} \cdot \sqrt{\sum (y_i-\bar y)^2}}$$
 
 - $x_i - \bar x$ là độ lệch của $x$ so với trung bình.
 - Nếu $x$ và $y$ thường **cùng lớn hoặc cùng nhỏ**, các tích đều dương và $r$ tiến về $+1$.
 - Nếu cái này lớn khi cái kia nhỏ, $r$ tiến về $-1$. Không liên quan thì $r$ gần 0.
 
-Ví dụ $x = (1, 2, 3)$, $y = (2, 4, 6)$: tử số $= (-1)(-2) + 0 + (1)(2) = 4$, mẫu số $= \sqrt{2}\,\sqrt{8} = 4$, vậy $r = 1$.
+Ví dụ $x = (1, 2, 3)$, $y = (2, 4, 6)$: tử số $= (-1)(-2) + 0 + (1)(2) = 4$, mẫu số $= \sqrt{2} \cdot \sqrt{8} = 4$, vậy $r = 1$.
 
 **Đọc kết quả:** `Time` có tương quan cao nhất với `Delay`, nhưng cũng chỉ 0,15. Không cột số nào đủ mạnh để đoán một mình. Lưu ý: $r$ chỉ đo quan hệ **đường thẳng**.
 
@@ -920,7 +920,7 @@ Với con người, 23h và 0h chỉ cách nhau 1 giờ. Nhưng với máy, 23 v
                   12h (0, −1)
 ```
 
-$$\text{gio\_sin} = \sin\left(\frac{2\pi \cdot h}{24}\right), \qquad \text{gio\_cos} = \cos\left(\frac{2\pi \cdot h}{24}\right)$$
+$$\text{gio sin} = \sin\left(\frac{2\pi \cdot h}{24}\right), \qquad \text{gio cos} = \cos\left(\frac{2\pi \cdot h}{24}\right)$$
 
 - $2\pi$ radian là một vòng tròn (360°).
 - $h/24$ là phần vòng tròn đã đi được. Lúc 6h là $6/24 = 1/4$ vòng.
@@ -1748,7 +1748,7 @@ $$\text{Accuracy} = \frac{50357+14754}{107464} = 0{,}606 \qquad F_1 = \frac{2 \t
 
 **Toán học:**
 
-$$TPR = \frac{TP}{TP+FN} \;(\text{= Recall}) \qquad FPR = \frac{FP}{FP+TN}$$
+$$TPR = \frac{TP}{TP+FN} = \text{Recall} \qquad FPR = \frac{FP}{FP+TN}$$
 
 TPR là tỷ lệ bắt đúng chuyến trễ. FPR là tỷ lệ báo nhầm trong số chuyến đúng giờ. Mỗi ngưỡng cho một điểm (FPR, TPR), nối lại thành đường ROC. Đường càng **cong về góc trên bên trái** càng tốt. **AUC** (Area Under Curve) là diện tích phía dưới đường.
 
